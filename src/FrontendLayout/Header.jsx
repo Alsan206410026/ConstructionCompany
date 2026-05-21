@@ -28,7 +28,7 @@ function Header() {
   useEffect(() => {
 
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 48)
+      setIsScrolled(window.scrollY > 50)
 
     }
 
@@ -97,9 +97,9 @@ function Header() {
 
         {/* Bottom Header */}
         <header
-          className={`top-0 py-4 transition-colors duration-150 ease-out
+          className={`py-4 transition-colors duration-150 ease-out
           ${isScrolled
-              ? 'bg-white text-black shadow-lg z-50 fixed w-full'
+              ? 'bg-white text-black shadow-lg z-50 fixed top-0 w-full'
               : 'bg-[#0D1F35] text-white'
             }`}
         >
