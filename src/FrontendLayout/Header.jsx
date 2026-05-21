@@ -97,9 +97,9 @@ function Header() {
 
         {/* Bottom Header */}
         <header
-          className={`sticky top-0 py-4 transition-colors duration-150 ease-out
+          className={`top-0 py-4 transition-colors duration-150 ease-out
           ${isScrolled
-              ? 'bg-white text-black shadow-lg z-50'
+              ? 'bg-white text-black shadow-lg z-50 fixed w-full'
               : 'bg-[#0D1F35] text-white'
             }`}
         >
