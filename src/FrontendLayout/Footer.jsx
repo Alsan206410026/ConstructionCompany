@@ -5,7 +5,8 @@ import {
     faPhone,
     faLocationDot,
     faClock,
-    faChevronRight
+    faChevronRight,
+    faArrowRight
 } from '@fortawesome/free-solid-svg-icons'
 
 import {
@@ -21,6 +22,57 @@ import { Link, NavLink } from 'react-router-dom'
 function Footer() {
     return (
         <>
+<section className="py-16 relative overflow-hidden bg-gradient-to-br from-[#1A3254] to-[#0A1828]">
+  {/* Grid Background */}
+  <div
+    className="absolute inset-0 pointer-events-none opacity-[0.04]"
+    style={{
+      backgroundImage: `
+        linear-gradient(rgb(200, 146, 42) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(200, 146, 42) 1px, transparent 1px)
+      `,
+      backgroundSize: "40px 40px"
+    }}
+  ></div>
+
+  <div className="max-w-7xl mx-auto px-6 relative z-10">
+    <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
+
+      {/* Left Content */}
+      <div>
+
+        <h2
+          className="text-4xl font-black text-white"
+          style={{
+            fontFamily: "'Barlow Condensed', sans-serif"
+          }}
+        >
+          READY TO BUILD SOMETHING GREAT?
+        </h2>
+
+        <p className="text-slate-300 text-sm mt-2">
+          Let's discuss your next infrastructure project.
+          Our team is ready.
+        </p>
+
+      </div>
+
+      {/* Button */}
+      <NavLink
+        to="/contact"
+        className="flex-shrink-0 flex items-center gap-2 bg-red-500 hover:bg-red-600 text-white font-black px-8 py-4 rounded transition-colors text-sm"
+        style={{
+          fontFamily: "'Barlow Condensed', sans-serif",
+          letterSpacing: "0.08em"
+        }}
+      >
+        START YOUR PROJECT
+        <FontAwesomeIcon icon={faArrowRight} className="w-4 h-4" />
+      </NavLink>
+
+    </div>
+  </div>
+</section>
             <footer className="bg-[#0D1F35] text-white">
 
                 {/* Main Footer */}
@@ -31,8 +83,8 @@ function Footer() {
 
                             {/* Company Info */}
                             <div>
-                                <h1 className="text-3xl font-bold mb-5">
-                                    <NavLink to="/">Construction Co.</NavLink>
+                                <h1 className="text-2xl font-bold mb-5">
+                                    <NavLink to="/">Malla Group Engineering</NavLink>
                                 </h1>
 
                                 <p className="text-gray-400 text-sm leading-7 mb-6">
@@ -233,27 +285,27 @@ function Footer() {
                 <div className="py-5 border-t border-white/10">
                     <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
 
-                            <p className="text-gray-500 text-sm text-center sm:text-left">
-                                © {new Date().getFullYear()} Construction Co. All rights reserved.
-                            </p>
-        
+                        <p className="text-gray-500 text-sm text-center sm:text-left">
+                            © {new Date().getFullYear()} Construction Co. All rights reserved.
+                        </p>
+
                         <div className="flex items-center gap-5 text-sm">
                             <Link
-                              
+
                                 className="text-gray-500 hover:text-red-500 transition duration-300"
                             >
                                 Privacy Policy
                             </Link>
 
                             <Link
-                                
+
                                 className="text-gray-500 hover:text-red-500 transition duration-300"
                             >
                                 Terms & Conditions
                             </Link>
 
                             <Link
-                                
+
                                 className="text-gray-500 hover:text-red-500 transition duration-300"
                             >
                                 Cookie Policy
