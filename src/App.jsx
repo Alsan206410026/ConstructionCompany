@@ -10,6 +10,7 @@ import AboutUs from './Frontend/AboutUS'
 import AboutBackground from './Frontend/AboutBackground'
 import AboutMd from './Frontend/AboutMd'
 import AboutProfile from './Frontend/AboutProfile'
+import ProjectDescription from './Frontend/ProjectDescription'
 
 function App() {
   return (
@@ -35,6 +36,7 @@ function App() {
         <Route path='/contact' element={<Contact />} />
         <Route path='/gallery' element={<Gallery />} />
         <Route path='/projects' element={<Projects />} />
+        <Route path="/projects/:id" element={<ProjectDescription />} />
         <Route path='/services' element={<Services />} />
 
       </Routes>

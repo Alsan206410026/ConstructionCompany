@@ -1,10 +1,26 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import Fr from '../FrontendLayout/Fr'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 
 function About() {
   const [isScrolled, setIsScrolled] = useState(false)
   const location = useLocation()
+  const previousPath = useRef(location.pathname)
+
+  useEffect(() => {
+    const prev = previousPath.current
+
+    const cameFromOutside = !prev.startsWith('/about')
+
+    if (cameFromOutside) {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth',
+      })
+    }
+
+    previousPath.current = location.pathname
+  }, [location.pathname])
 
   useEffect(() => {
     const handleScroll = () => {
