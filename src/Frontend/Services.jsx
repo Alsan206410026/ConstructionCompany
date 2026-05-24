@@ -91,9 +91,9 @@ function Services() {
             <div className="space-y-8">
 
               {/* Service 1 */}
-              <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl duration-300">
+              <div className="bg-white  rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl duration-300">
 
-                <div className="grid lg:grid-cols-2">
+                <div className="grid md:grid-cols-2">
 
                   {/* Content */}
                   <div className="p-8 lg:p-10">
@@ -162,11 +162,11 @@ function Services() {
                   </div>
 
                   {/* Image */}
-                  <div className="min-h-[300px]">
+                  <div className="min-h-[300px] hidden md:block">
                     <img
                       src="https://images.unsplash.com/photo-1503594384566-461fe158e797?w=700&h=480&fit=crop&auto=format"
                       alt="Construction Consultancy"
-                      className="w-full h-full object-cover"
+                      className=" w-full h-full object-cover"
                     />
                   </div>
 
@@ -176,10 +176,10 @@ function Services() {
               {/* Service 2 */}
               <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl duration-300">
 
-                <div className="grid lg:grid-cols-2">
+                <div className="grid md:grid-cols-2">
 
                   {/* Image */}
-                  <div className="min-h-[300px]">
+                  <div className="min-h-[300px] hidden md:block">
                     <img
                       src="https://images.unsplash.com/photo-1503594384566-461fe158e797?w=700&h=480&fit=crop&auto=format"
                       alt="Project Supervision"
@@ -221,7 +221,7 @@ function Services() {
               {/* Service 3 */}
               <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl duration-300">
 
-                <div className="grid lg:grid-cols-2">
+                <div className="grid md:grid-cols-2">
 
                   {/* Content */}
                   <div className="p-8 lg:p-10">
@@ -253,7 +253,7 @@ function Services() {
                   </div>
 
                   {/* Image */}
-                  <div className="min-h-[300px]">
+                  <div className="min-h-[300px] hidden md:block">
                     <img
                       src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=700&h=480&fit=crop&auto=format"
                       alt="Engineering Solutions"
