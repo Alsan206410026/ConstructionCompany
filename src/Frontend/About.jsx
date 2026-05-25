@@ -7,19 +7,12 @@ function About() {
   const location = useLocation()
   const previousPath = useRef(location.pathname)
 
+ // Scroll to top on page change
   useEffect(() => {
-    const prev = previousPath.current
-
-    const cameFromOutside = !prev.startsWith('/about')
-
-    if (cameFromOutside) {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth',
-      })
-    }
-
-    previousPath.current = location.pathname
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth',
+    })
   }, [location.pathname])
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import Fr from '../FrontendLayout/Fr'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
@@ -9,6 +9,13 @@ import {
 } from '@fortawesome/free-solid-svg-icons'
 
 function Services() {
+   // Scroll to top on page change
+    useEffect(() => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth',
+      })
+    }, [])
   return (
     <>
       <Fr>
