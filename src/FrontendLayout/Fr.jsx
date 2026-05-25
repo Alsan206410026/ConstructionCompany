@@ -28,7 +28,7 @@ function Fr({ children }) {
             {/* go to top */}
             {isScroll && (
                 <div className='fixed bottom-4 right-4 bg-red-500 text-white p-2 rounded-full cursor-pointer  transition duration-300 z-50 hover:bg-red-600' onClick={scroll}>
-                    <FontAwesomeIcon icon={faCaretUp} size="xl" />
+                    <FontAwesomeIcon icon={faCaretUp} size="l lg:xl" />
                 </div>
             )}
             {children}
