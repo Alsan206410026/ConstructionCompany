@@ -113,13 +113,13 @@ useEffect(() => {
           <nav>
             <ul className={`lg:flex items-center gap-8 font-medium ${isMenuOpen ? 'block border-t border-gray-400 mt-4 w-full py-4 space-y-4 absolute top-full left-0 right-0 bg-[#0D1F35] shadow-lg' : 'hidden lg:flex'}`} >
 
-              <li className={`${isMenuOpen ? 'mx-6' : ''}`}>
+              <li className={`${isMenuOpen ? 'mx-4' : ''}`}>
                 <NavLink
                   to="/"
                  
                   className={({ isActive }) =>
                     isActive
-                      ? `${navLinkClass} text-red-500 lg:before:w-full  ${isMenuOpen ? 'px-3 py-2 rounded-md  w-full  bg-red-100/20' : ''}`
+                      ? `${navLinkClass} text-red-500 lg:before:w-full  ${isMenuOpen ? 'px-3  py-2 rounded-md  w-full  bg-red-100/20' : ''}`
                       : `${isMenuOpen ? 'px-3 py-2 text-white rounded-md w-full' : ''} ${navLinkClass}`
                   }
                 >
