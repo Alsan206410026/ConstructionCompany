@@ -84,7 +84,7 @@ function Footer() {
                             {/* Company Info */}
                             <div>
                                 <h1 className="text-2xl font-bold mb-5">
-                                    <NavLink to="/">Malla Group Engineering</NavLink>
+                                    <NavLink to="/">Abc Group Engineering</NavLink>
                                 </h1>
 
                                 <p className="text-gray-400 text-sm leading-7 mb-6">
@@ -250,7 +250,7 @@ function Footer() {
                                             className="text-red-500 mt-1"
                                         />
                                         <span className="text-gray-400 text-sm">
-                                            +91 9876543210
+                                            +977-98**********
                                         </span>
                                     </li>
 
@@ -260,7 +260,7 @@ function Footer() {
                                             className="text-red-500 mt-1"
                                         />
                                         <span className="text-gray-400 text-sm">
-                                            alsanpokareel@gmail.com
+                                            alsanpokarel@gmail.com
                                         </span>
                                     </li>
 
