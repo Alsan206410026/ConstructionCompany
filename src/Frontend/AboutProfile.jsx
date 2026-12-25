@@ -12,7 +12,7 @@ function AboutProfile() {
           </span>
 
           <h2 className="text-4xl lg:text-5xl font-bold text-[#0D1F35] mb-4 leading-tight">
-            Malla & Group Engineering Associates Pvt. Ltd.
+            ABC Group Engineering
           </h2>
 
           <p className="text-gray-600 text-base lg:text-lg leading-relaxed">
@@ -31,7 +31,7 @@ function AboutProfile() {
             <div className="bg-[#F8FAFC] border border-gray-200 rounded-2xl p-8 hover:border-red-700 duration-300 transition-all hover:shadow-lg mb-10">
 
               <p className="text-gray-600 leading-relaxed mb-5">
-                Malla & Group Engineering Associates Pvt. Ltd. was
+                ABC Group Engineering was
                 established in 2072 B.S. (2015 A.D.) with the objective
                 of delivering reliable engineering consultancy, planning,
                 supervision, and project management services across Nepal.

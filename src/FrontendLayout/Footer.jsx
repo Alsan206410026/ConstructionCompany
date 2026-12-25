@@ -84,7 +84,7 @@ function Footer() {
                             {/* Company Info */}
                             <div>
                                 <h1 className="text-2xl font-bold mb-5">
-                                    <NavLink to="/">Abc Group Engineering</NavLink>
+                                    <NavLink to="/">ABC Group Engineering</NavLink>
                                 </h1>
 
                                 <p className="text-gray-400 text-sm leading-7 mb-6">

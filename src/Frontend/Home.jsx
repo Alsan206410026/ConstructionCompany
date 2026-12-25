@@ -58,8 +58,8 @@ function Home() {
 
                     {/* Description */}
                     <p className="text-gray-300 text-xs sm:text-sm md:text-lg leading-5 sm:leading-6 md:leading-7 lg:leading-8 max-w-2xl">
-                        Malla & Group Engineering Associates Pvt. Ltd.
-                        delivers sustainable engineering, planning,
+                        ABC Group Engineering delivers sustainable
+                        engineering, planning,
                         infrastructure, surveying, and consultancy
                         services across Nepal with technical expertise,
                         innovation, and long-term development goals.
@@ -183,8 +183,7 @@ function Home() {
 
                 {/* Description */}
                 <p className="text-gray-600 text-sm sm:text-base lg:text-lg leading-6 sm:leading-7 lg:leading-8 max-w-2xl">
-                    Established in 2015, Malla & Group Engineering
-                    Associates Pvt. Ltd. is a multidisciplinary consulting
+                    Established in 2015, ABC Group Engineering is a multidisciplinary consulting
                     firm delivering engineering, surveying, planning,
                     infrastructure supervision, environmental studies,
                     and technical consultancy services across Nepal

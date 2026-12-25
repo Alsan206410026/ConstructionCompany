@@ -45,7 +45,7 @@ function AboutBackground() {
               </h3>
 
               <p className="text-gray-600 text-sm leading-relaxed">
-                Malla & Group Engineering Associates Pvt. Ltd. was established
+                ABC Group Engineering was established
                 in 2072 B.S. (2015 A.D.) with the vision of providing reliable,
                 innovative, and sustainable engineering consultancy services
                 throughout Nepal.

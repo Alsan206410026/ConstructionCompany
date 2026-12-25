@@ -82,7 +82,7 @@ function AboutMd() {
           <div className="space-y-5 text-gray-600 leading-relaxed mb-10">
 
             <p>
-              Malla & Group Engineering Associates Pvt. Ltd. is committed to
+              ABC Group Engineering is committed to
               delivering professional engineering consultancy,
               infrastructure planning, supervision, and project management
               services with quality, responsibility, and technical excellence.
