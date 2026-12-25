@@ -22,7 +22,7 @@ function AboutMd() {
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0D1F35]/90 to-transparent p-4">
 
               <h3 className="text-lg font-semibold text-white">
-                Er. Pushkar Malla
+                Er. Alsan
               </h3>
 
               <p className="text-red-300 text-sm">
@@ -69,7 +69,7 @@ function AboutMd() {
           <div className="mb-8 max-w-3xl">
 
             <h2 className="text-4xl lg:text-5xl font-bold text-[#0D1F35] mt-3 mb-3">
-              Er. Pushkar Malla
+              Er.Alsan
             </h2>
 
             <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase mb-4 px-4 py-2 rounded-full bg-red-100 text-red-700 border border-red-200">
@@ -117,7 +117,7 @@ function AboutMd() {
             </p>
 
             <h4 className="text-[#0D1F35] font-semibold">
-              — Er. Pushkar Malla, Managing Director
+              — Er. Alsan, Managing Director
             </h4>
 
           </div>
